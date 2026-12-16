@@ -4,7 +4,7 @@ A client-side Fabric mod for Minecraft 1.21.11.
 
 ## Download
 
-[Download the latest mod JAR](https://github.com/rahatrind/Ht1-pvp-v2/releases/latest/download/omnibox-pvp-mod.jar)
+[Download the mod JAR](https://raw.githubusercontent.com/rahatrind/Ht1-pvp-v2/main/dist/omnibox-pvp-mod.jar)
 
 ## Install
 
