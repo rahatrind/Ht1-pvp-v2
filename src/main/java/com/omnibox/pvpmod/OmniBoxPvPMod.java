@@ -74,7 +74,7 @@ public class OmniBoxPvPMod implements ClientModInitializer {
                     continue;
                 }
 
-                client.player.getInventory().selected = waterBucketSlot;
+                client.player.getInventory().setSelectedSlot(waterBucketSlot);
                 client.player.displayClientMessage(
                         Component.literal("Water bucket selected. Place it yourself."),
                         true
