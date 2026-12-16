@@ -13,7 +13,14 @@ A client-side Fabric mod for Minecraft 1.21.11.
 3. Put `omnibox-pvp-mod.jar` in your Minecraft `mods` folder.
 4. Launch the Fabric profile with Java 21 or newer.
 
-This version is a basic client-mod bootstrap: it initializes and logs when loaded. It does not yet add PvP controls or optimization features.
+## Controls
+
+The mod provides a manual water-bucket helper:
+
+- Press **V** to enable or disable the helper.
+- Press **B** to select a water bucket from your hotbar. You still place it yourself.
+
+Both keys can be rebound in Minecraft's **Options → Controls** menu under **OmniBox PvP**. This mod does not automatically use items, interact with servers, or bypass anti-cheat. Follow each server's rules; the controls are your responsibility.
 
 ## Build
 
